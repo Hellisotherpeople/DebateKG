@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "debatekg"
+version = "0.2.0"
+description = "Semantic sentence knowledge graphs and argument chain discovery (DebateKG, EACL 2023)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Allen Roush" }]
+dependencies = [
+    "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=2.6", "pysbd>=0.3.4"]
+notebook = ["txtai[graph,pipeline,similarity]", "datasets>=2.18", "pysbd>=0.3.4", "tqdm>=4.66"]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+debatekg = "debatekg:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["debatekg.py"]
