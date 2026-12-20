@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use DebateKG in your research, please cite the paper below."
+title: "DebateKG: Automatic Policy Debate Case Creation with Semantic Knowledge Graphs"
+type: software
+authors:
+  - family-names: "Roush"
+    given-names: "Allen"
+  - family-names: "Mezzetti"
+    given-names: "David"
+repository-code: "https://github.com/Hellisotherpeople/DebateKG"
+license: "LicenseRef-MITNC-1.0"
+preferred-citation:
+  type: conference-paper
+  title: "DebateKG: Automatic Policy Debate Case Creation with Semantic Knowledge Graphs"
+  authors:
+    - family-names: "Roush"
+      given-names: "Allen"
+    - family-names: "Mezzetti"
+      given-names: "David"
+  collection-title: "Proceedings of the 4th New Frontiers in Summarization Workshop (EMNLP 2023)"
+  year: 2023
+  url: "https://aclanthology.org/2023.newsum-1.10"
